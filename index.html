@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Zareeba ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- PASSWORD PAGE -->
+  <main id="passwordScreen" class="screen">
+    <div class="card">
+      <p class="small-title">PRIVATE ACCESS</p>
+      <h1>Enter password</h1>
+      <p class="subtext">Something is waiting for you.</p>
+
+      <input type="password" id="passwordInput" placeholder="Password">
+
+      <p id="passwordMessage"></p>
+
+      <button id="passwordButton">Enter</button>
+    </div>
+  </main>
+
+
+  <!-- ROBOT PAGE -->
+  <main id="robotScreen" class="screen hidden">
+    <div class="card">
+      <p class="small-title">SECURITY CHECK</p>
+      <h1>One tiny thing.</h1>
+
+      <label class="robot-check">
+        <input type="checkbox" id="robotCheck">
+        <span>I'm not a robot</span>
+      </label>
+
+      <p id="verificationText"></p>
+
+      <button id="continueButton" class="hidden">
+        Continue →
+      </button>
+    </div>
+  </main>
+
+
+  <!-- HEY PAGE -->
+  <main id="introScreen" class="screen hidden">
+
+    <div class="intro-card">
+
+      <div class="giraffe">🦒</div>
+
+      <h1>HEY!</h1>
+
+      <p class="intro-text">
+        I made something for you.
+      </p>
+
+      <p class="question">
+        Do you want to see it?
+      </p>
+
+      <div class="buttons">
+        <button id="yesButton">YES!</button>
+        <button id="noButton" class="no-button">NO</button>
+      </div>
+
+      <p id="wrongAnswer" class="hidden wrong">
+        BEEP! Wrong answer. Go back. 🚨
+      </p>
+
+    </div>
+
+  </main>
+
+
+  <!-- DARK ROOM -->
+  <main id="darkRoom" class="hidden">
+
+    <div class="dark-title">
+      <p>ARCHIVE ROOM</p>
+      <h1>Find what matters.</h1>
+      <span>Move your mouse around.</span>
+    </div>
+
+    <div id="torch"></div>
+
+    <div class="memory random random1">
+      <img src="random1.jpg">
+    </div>
+
+    <div class="memory random random2">
+      <img src="random2.jpg">
+    </div>
+
+    <div class="memory random random3">
+      <img src="random3.jpg">
+    </div>
+
+    <div class="memory random random4">
+      <img src="random4.jpg">
+    </div>
+
+    <div class="memory important important1">
+      <img src="important1.jpg">
+    </div>
+
+    <div class="memory important important2">
+      <img src="important2.jpg">
+    </div>
+
+    <div class="memory important important3">
+      <img src="important3.jpg">
+    </div>
+
+    <div class="memory important important4">
+      <img src="important4.jpg">
+    </div>
+
+    <div class="counter">
+      <span>MEMORIES FOUND</span>
+      <strong id="memoryCount">0 / 4</strong>
+    </div>
+
+    <div id="roomComplete" class="complete hidden">
+      <div class="complete-card">
+
+        <p class="archive-label">ARCHIVE RECOVERED</p>
+
+        <h2>You found all four.</h2>
+
+        <p>
+          But these four pictures belong to two of the creator's most amazing days.
+        </p>
+
+        <p>
+          Think you can put the memories back in the right sequence?
+        </p>
+
+        <button id="memoryContinue">
+          Continue →
+        </button>
+
+      </div>
+    </div>
+
+  </main>
+
+
+  <!-- MEMORY PUZZLE -->
+  <main id="puzzleScreen" class="screen hidden">
+
+    <div class="puzzle-card">
+
+      <p class="small-title">MEMORY RECONSTRUCTION</p>
+
+      <h1>Put the memories back together.</h1>
+
+      <p class="puzzle-subtext">
+        Drag the four pictures into the order you think everything happened.
+      </p>
+
+      <div class="puzzle-grid" id="puzzleGrid">
+
+        <div class="puzzle-photo" draggable="true" data-order="3">
+          <img src="important3.jpg">
+        </div>
+
+        <div class="puzzle-photo" draggable="true" data-order="1">
+          <img src="important1.jpg">
+        </div>
+
+        <div class="puzzle-photo" draggable="true" data-order="4">
+          <img src="important4.jpg">
+        </div>
+
+        <div class="puzzle-photo" draggable="true" data-order="2">
+          <img src="important2.jpg">
+        </div>
+
+      </div>
+
+      <button id="checkOrder">Check order</button>
+
+      <p id="puzzleMessage"></p>
+
+    </div>
+
+  </main>
+
+
+  <!-- PHOTO STRIP -->
+  <main id="photoStripScreen" class="screen hidden">
+
+    <div class="strip-content">
+
+      <p class="small-title">MEMORY RESTORED</p>
+
+      <h1>Exactly how it happened.</h1>
+
+      <p class="strip-subtext">
+        Some days deserve to be kept in order.
+      </p>
+
+      <div class="photo-strip">
+
+        <div class="strip-photo">
+          <img src="important1.jpg">
+        </div>
+
+        <div class="strip-photo">
+          <img src="important2.jpg">
+        </div>
+
+        <div class="strip-photo">
+          <img src="important3.jpg">
+        </div>
+
+        <div class="strip-photo">
+          <img src="important4.jpg">
+        </div>
+
+      </div>
+
+      <button id="stripContinue">
+        One last thing →
+      </button>
+
+    </div>
+
+  </main>
+
+
+<!-- FINAL PAGE -->
+<main id="birthdayScreen" class="screen hidden">
+
+  <div class="final-image-container">
+    <img src="finalimage.jpeg" alt="">
+  </div>
+
+</main>
+<script src="script.js"></script>
+
+</body>
+</html>

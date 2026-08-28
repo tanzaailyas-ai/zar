@@ -1,0 +1,538 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Fredoka", sans-serif;
+  color: #40354d;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.screen {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* PASSWORD + ROBOT — PASTEL */
+
+#passwordScreen,
+#robotScreen {
+  background:
+    radial-gradient(circle at 10% 15%, #f8dce8 0 7%, transparent 8%),
+    radial-gradient(circle at 90% 20%, #ddd2f5 0 8%, transparent 9%),
+    radial-gradient(circle at 80% 85%, #dcecf2 0 9%, transparent 10%),
+    #fffaf2;
+}
+
+.card {
+  width: min(90%, 420px);
+  padding: 45px 35px;
+  background: rgba(255,255,255,.92);
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 15px 50px rgba(60,40,80,.12);
+}
+
+.small-title {
+  font-size: 11px;
+  letter-spacing: 3px;
+  opacity: .5;
+}
+
+.card h1 {
+  font-size: 34px;
+}
+
+.subtext {
+  opacity: .65;
+}
+
+input[type="password"] {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #eee4dc;
+  border-radius: 15px;
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+#passwordMessage,
+#verificationText {
+  min-height: 20px;
+  font-size: 14px;
+  color: #a75c72;
+}
+
+button {
+  border: none;
+  padding: 14px 30px;
+  border-radius: 999px;
+  background: #40354d;
+  color: white;
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform .2s ease;
+}
+
+button:hover {
+  transform: scale(1.04);
+}
+
+.robot-check {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 17px;
+  margin: 25px;
+}
+
+
+/* HEY PAGE — BUTTER YELLOW + LILAC CHECKS */
+
+#introScreen {
+  background-color: #fff1a8;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(186,163,225,.42) 50%,
+      transparent 50%
+    ),
+    linear-gradient(
+      rgba(186,163,225,.42) 50%,
+      transparent 50%
+    );
+
+  background-size: 70px 70px;
+}
+
+.intro-card {
+  width: min(90%, 620px);
+  padding: 55px 35px;
+  background: rgba(255,255,255,.78);
+  border-radius: 42px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(82,61,105,.14);
+}
+
+.giraffe {
+  font-size: 90px;
+  animation: bounce 2s infinite;
+}
+
+.intro-card h1 {
+  font-size: 90px;
+  margin: 5px 0;
+}
+
+.intro-text {
+  font-size: 25px;
+  margin: 0;
+}
+
+.question {
+  font-size: 19px;
+  opacity: .7;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.no-button {
+  background: white;
+  color: #40354d;
+}
+
+
+/* DARK ARCHIVE ROOM */
+
+#darkRoom {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  height: 100vh;
+  overflow: hidden;
+  background: #030303;
+  color: white;
+  cursor: none;
+}
+
+.dark-title {
+  position: absolute;
+  top: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.dark-title p {
+  font-size: 10px;
+  letter-spacing: 4px;
+  opacity: .4;
+}
+
+.dark-title h1 {
+  margin: 5px 0;
+  font-size: 32px;
+}
+
+.dark-title span {
+  opacity: .4;
+  font-size: 14px;
+}
+
+#torch {
+  position: fixed;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 20;
+  transform: translate(-50%, -50%);
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(255,255,255,.9) 0%,
+      rgba(255,255,255,.4) 12%,
+      rgba(255,255,255,.12) 35%,
+      transparent 70%
+    );
+
+  mix-blend-mode: screen;
+}
+
+.memory {
+  position: absolute;
+  width: 145px;
+  padding: 7px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,.7);
+  opacity: 0;
+  transform: scale(.8);
+  transition: .3s ease;
+  z-index: 5;
+}
+
+.memory img {
+  display: block;
+  width: 100%;
+  height: 115px;
+  object-fit: cover;
+}
+
+.random1 {
+  top: 20%;
+  left: 12%;
+  transform: rotate(-8deg);
+}
+
+.random2 {
+  top: 65%;
+  left: 20%;
+  transform: rotate(6deg);
+}
+
+.random3 {
+  top: 27%;
+  right: 12%;
+  transform: rotate(7deg);
+}
+
+.random4 {
+  bottom: 12%;
+  right: 20%;
+  transform: rotate(-7deg);
+}
+
+.important1 {
+  top: 58%;
+  right: 38%;
+  transform: rotate(5deg);
+}
+
+.important2 {
+  top: 18%;
+  right: 38%;
+  transform: rotate(-6deg);
+}
+
+.important3 {
+  top: 38%;
+  left: 7%;
+  transform: rotate(8deg);
+}
+
+.important4 {
+  top: 68%;
+  right: 8%;
+  transform: rotate(-5deg);
+}
+
+.memory.revealed {
+  opacity: 1;
+  transform: scale(1) rotate(0);
+}
+
+.counter {
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  text-align: center;
+  padding: 12px 22px;
+  background: rgba(255,255,255,.08);
+  border-radius: 30px;
+}
+
+.counter span {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 2px;
+  opacity: .45;
+}
+
+.counter strong {
+  font-size: 19px;
+}
+
+.complete {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,.85);
+}
+
+.complete-card {
+  width: min(90%, 430px);
+  padding: 45px 35px;
+  background: #fffaf2;
+  color: #40354d;
+  border-radius: 28px;
+  text-align: center;
+}
+
+.complete-card h2 {
+  font-size: 32px;
+}
+
+
+/* MEMORY PUZZLE — SOFT PURPLE/YELLOW */
+
+#puzzleScreen {
+  background:
+    radial-gradient(circle at 15% 20%, #e6dcf5 0 8%, transparent 9%),
+    radial-gradient(circle at 85% 80%, #f5e3cc 0 10%, transparent 11%),
+    #f8f5ef;
+
+  padding: 30px;
+}
+
+.puzzle-card {
+  width: min(95%, 850px);
+  padding: 45px 35px;
+  background: rgba(255,255,255,.88);
+  border-radius: 35px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(60,40,80,.12);
+}
+
+.puzzle-card h1 {
+  font-size: 42px;
+  margin: 10px 0;
+}
+
+.puzzle-subtext {
+  max-width: 500px;
+  margin: 0 auto 30px;
+  opacity: .65;
+}
+
+.puzzle-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.puzzle-photo {
+  background: white;
+  padding: 7px;
+  border-radius: 12px;
+  cursor: grab;
+  box-shadow: 0 8px 20px rgba(0,0,0,.12);
+}
+
+.puzzle-photo.dragging {
+  opacity: .4;
+}
+
+.puzzle-photo img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+  border-radius: 7px;
+  pointer-events: none;
+}
+
+#puzzleMessage {
+  min-height: 24px;
+  font-size: 16px;
+  margin-top: 18px;
+}
+
+
+/* PHOTO STRIP */
+
+#photoStripScreen {
+  min-height: 100vh;
+  padding: 50px 25px;
+
+  background:
+    radial-gradient(circle at 15% 20%, #eadff7 0 8%, transparent 9%),
+    radial-gradient(circle at 85% 80%, #fff0b5 0 10%, transparent 11%),
+    #fffaf2;
+}
+
+.strip-content {
+  width: min(95%, 950px);
+  text-align: center;
+}
+
+.strip-content h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  margin: 10px 0;
+}
+
+.strip-subtext {
+  font-size: 18px;
+  opacity: .65;
+  margin-bottom: 40px;
+}
+
+.photo-strip {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin: 0 auto 40px;
+  padding: 14px;
+  width: fit-content;
+  max-width: 100%;
+  background: #fff;
+  box-shadow: 0 18px 45px rgba(60,40,80,.15);
+}
+
+.strip-photo {
+  width: min(19vw, 180px);
+  min-width: 120px;
+  padding: 5px;
+}
+
+.strip-photo img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* FINAL BIRTHDAY PAGE */
+
+#birthdayScreen {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #fff1a8;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(186, 163, 225, .42) 50%,
+      transparent 50%
+    ),
+    linear-gradient(
+      rgba(186, 163, 225, .42) 50%,
+      transparent 50%
+    );
+
+  background-size: 70px 70px;
+}
+
+.final-photo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: min(50vw, 300px);
+}
+
+.final-photo-container img {
+  display: block;
+
+  max-width: 100%;
+  max-height: 80vh;
+
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 18px 45px rgba(82, 61, 105, .18);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+  #birthdayScreen {
+    padding: 25px 15px;
+  }
+
+  .final-photo-container {
+    width: 92vw;
+  }
+
+  .final-photo-container img {
+    max-height: 85vh;
+    border-radius: 12px;
+  }
+
+}
